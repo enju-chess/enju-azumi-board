@@ -1,7 +1,7 @@
 {
  "market": "jp",
- "updated": "2026-12-03 18:23",
- "price_date": "2026-12-03",
+ "updated": "2026-12-05 01:23",
+ "price_date": "2026-12-04",
  "rule": "TOPIX500（AI関連を除く）の12ヶ月モメンタム上位10銘柄を均等な金額で持つ。新しく入った銘柄は、終値が5日線を下回った翌日に買う（押し目買い）。毎月末に入れ替え。",
  "usdjpy": 1.0,
  "dip_rule": true,
@@ -146,13 +146,13 @@
   ]
  },
  "latest": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "top": [
    {
     "ticker": "8050.T",
     "name": "セイコーグループ",
     "sector": "精密機器",
-    "momentum": 2.0691,
+    "momentum": 1.8831,
     "price": 9574.0,
     "ma5": 9037.0,
     "dip": false
@@ -161,52 +161,43 @@
     "ticker": "6098.T",
     "name": "リクルートホールディングス",
     "sector": "サービス業",
-    "momentum": 1.3416,
+    "momentum": 1.3155,
     "price": 17280.0,
     "ma5": 17253.0,
-    "dip": false
-   },
-   {
-    "ticker": "8368.T",
-    "name": "百五銀行",
-    "sector": "銀行業",
-    "momentum": 1.2284,
-    "price": 1882.0,
-    "ma5": 1844.4,
     "dip": false
    },
    {
     "ticker": "2531.T",
     "name": "宝ホールディングス",
     "sector": "食料品",
-    "momentum": 1.2084,
+    "momentum": 1.3137,
     "price": 2825.0,
     "ma5": 2765.3,
+    "dip": false
+   },
+   {
+    "ticker": "8368.T",
+    "name": "百五銀行",
+    "sector": "銀行業",
+    "momentum": 1.1931,
+    "price": 1882.0,
+    "ma5": 1844.4,
     "dip": false
    },
    {
     "ticker": "6752.T",
     "name": "パナソニック　ホールディングス",
     "sector": "電気機器",
-    "momentum": 1.1726,
+    "momentum": 1.0876,
     "price": 3335.0,
     "ma5": 3096.7,
-    "dip": false
-   },
-   {
-    "ticker": "6324.T",
-    "name": "ハーモニック・ドライブ・システムズ",
-    "sector": "機械",
-    "momentum": 1.0881,
-    "price": 4774.0,
-    "ma5": 4396.2,
     "dip": false
    },
    {
     "ticker": "8366.T",
     "name": "滋賀銀行",
     "sector": "銀行業",
-    "momentum": 1.0504,
+    "momentum": 1.0189,
     "price": 1997.0,
     "ma5": 1934.4,
     "dip": false
@@ -215,7 +206,7 @@
     "ticker": "7380.T",
     "name": "十六フィナンシャルグループ",
     "sector": "銀行業",
-    "momentum": 1.0225,
+    "momentum": 0.9938,
     "price": 2133.5,
     "ma5": 2088.4,
     "dip": false
@@ -224,7 +215,7 @@
     "ticker": "5301.T",
     "name": "東海カーボン",
     "sector": "ガラス・土石製品",
-    "momentum": 0.95,
+    "momentum": 0.9007,
     "price": 1604.5,
     "ma5": 1540.4,
     "dip": false
@@ -233,52 +224,61 @@
     "ticker": "9962.T",
     "name": "ミスミグループ本社",
     "sector": "卸売業",
-    "momentum": 0.9269,
+    "momentum": 0.8958,
     "price": 3920.0,
     "ma5": 3733.2,
-    "dip": false
-   },
-   {
-    "ticker": "3105.T",
-    "name": "日清紡ホールディングス",
-    "sector": "電気機器",
-    "momentum": 0.888,
-    "price": 1952.5,
-    "ma5": 1864.4,
-    "dip": false
-   },
-   {
-    "ticker": "6407.T",
-    "name": "ＣＫＤ",
-    "sector": "機械",
-    "momentum": 0.8711,
-    "price": 4472.0,
-    "ma5": 4196.8,
-    "dip": false
-   },
-   {
-    "ticker": "9147.T",
-    "name": "ＮＩＰＰＯＮ　ＥＸＰＲＥＳＳホールディングス",
-    "sector": "陸運業",
-    "momentum": 0.8594,
-    "price": 5983.0,
-    "ma5": 5843.4,
     "dip": false
    },
    {
     "ticker": "6134.T",
     "name": "ＦＵＪＩ",
     "sector": "機械",
-    "momentum": 0.8535,
+    "momentum": 0.8755,
     "price": 5379.0,
     "ma5": 5076.6,
+    "dip": false
+   },
+   {
+    "ticker": "9147.T",
+    "name": "ＮＩＰＰＯＮ　ＥＸＰＲＥＳＳホールディングス",
+    "sector": "陸運業",
+    "momentum": 0.8532,
+    "price": 5983.0,
+    "ma5": 5843.4,
+    "dip": false
+   },
+   {
+    "ticker": "8377.T",
+    "name": "ほくほくフィナンシャルグループ",
+    "sector": "銀行業",
+    "momentum": 0.8469,
+    "price": 739.2,
+    "ma5": 723.98,
+    "dip": false
+   },
+   {
+    "ticker": "6407.T",
+    "name": "ＣＫＤ",
+    "sector": "機械",
+    "momentum": 0.8411,
+    "price": 4472.0,
+    "ma5": 4196.8,
+    "dip": false
+   },
+   {
+    "ticker": "6324.T",
+    "name": "ハーモニック・ドライブ・システムズ",
+    "sector": "機械",
+    "momentum": 0.8288,
+    "price": 4774.0,
+    "ma5": 4396.2,
     "dip": false
    },
    {
     "ticker": "6952.T",
     "name": "カシオ計算機",
     "sector": "電気機器",
-    "momentum": 0.8328,
+    "momentum": 0.8132,
     "price": 2284.0,
     "ma5": 2173.7,
     "dip": false
