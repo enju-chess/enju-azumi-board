@@ -1,9 +1,9 @@
 {
  "market": "us",
- "updated": "2026-12-09 16:08",
- "price_date": "2026-12-08",
+ "updated": "2026-12-10 19:48",
+ "price_date": "2026-12-09",
  "rule": "S&P500（AI関連を除く）の6ヶ月モメンタム上位10銘柄を均等な金額で持つ。毎月末に入れ替え。",
- "usdjpy": 161.29,
+ "usdjpy": 161.12,
  "dip_rule": false,
  "official": {
   "date": "2026-11-30",
@@ -13,215 +13,215 @@
     "name": "Charles River Laboratories",
     "sector": "Health Care",
     "momentum": 1.0657,
-    "price": 341.69
+    "price": 341.34
    },
    {
     "ticker": "ILMN",
     "name": "Illumina, Inc.",
     "sector": "Health Care",
     "momentum": 0.7644,
-    "price": 215.36
+    "price": 211.94
    },
    {
     "ticker": "MRNA",
     "name": "Moderna",
     "sector": "Health Care",
     "momentum": 0.7461,
-    "price": 256.68
+    "price": 250.36
    },
    {
     "ticker": "SN",
     "name": "SharkNinja",
     "sector": "Consumer Discretionary",
     "momentum": 0.7049,
-    "price": 254.95
+    "price": 248.93
    },
    {
     "ticker": "MPC",
     "name": "Marathon Petroleum",
     "sector": "Energy",
     "momentum": 0.6767,
-    "price": 362.08
+    "price": 365.9
    },
    {
     "ticker": "RVTY",
     "name": "Revvity",
     "sector": "Health Care",
     "momentum": 0.651,
-    "price": 155.06
+    "price": 151.54
    },
    {
     "ticker": "VEEV",
     "name": "Veeva Systems",
     "sector": "Health Care",
     "momentum": 0.645,
-    "price": 279.52
+    "price": 276.22
    },
    {
     "ticker": "P",
     "name": "Everpure",
     "sector": "Information Technology",
     "momentum": 0.6246,
-    "price": 112.43
+    "price": 113.28
    },
    {
     "ticker": "OKTA",
     "name": "Okta, Inc.",
     "sector": "Information Technology",
     "momentum": 0.5871,
-    "price": 223.47
+    "price": 208.56
    },
    {
     "ticker": "VLO",
     "name": "Valero Energy",
     "sector": "Energy",
     "momentum": 0.5288,
-    "price": 346.19
+    "price": 347.56
    },
    {
     "ticker": "PSX",
     "name": "Phillips 66",
     "sector": "Energy",
     "momentum": 0.5261,
-    "price": 247.11
+    "price": 249.67
    },
    {
     "ticker": "ZBRA",
     "name": "Zebra Technologies",
     "sector": "Information Technology",
     "momentum": 0.5098,
-    "price": 325.84
+    "price": 323.63
    },
    {
     "ticker": "IQV",
     "name": "IQVIA",
     "sector": "Health Care",
     "momentum": 0.4723,
-    "price": 266.06
+    "price": 260.69
    },
    {
     "ticker": "MTD",
     "name": "Mettler Toledo",
     "sector": "Health Care",
     "momentum": 0.4521,
-    "price": 1718.87
+    "price": 1712.7
    },
    {
     "ticker": "ALLE",
     "name": "Allegion",
     "sector": "Industrials",
     "momentum": 0.4478,
-    "price": 188.11
+    "price": 188.63
    }
   ]
  },
  "latest": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "top": [
    {
     "ticker": "MRNA",
     "name": "Moderna",
     "sector": "Health Care",
-    "momentum": 0.9228,
-    "price": 256.68
-   },
-   {
-    "ticker": "VEEV",
-    "name": "Veeva Systems",
-    "sector": "Health Care",
-    "momentum": 0.8114,
-    "price": 279.52
+    "momentum": 1.1118,
+    "price": 250.36
    },
    {
     "ticker": "CRL",
     "name": "Charles River Laboratories",
     "sector": "Health Care",
-    "momentum": 0.7778,
-    "price": 341.69
+    "momentum": 0.8967,
+    "price": 341.34
+   },
+   {
+    "ticker": "VEEV",
+    "name": "Veeva Systems",
+    "sector": "Health Care",
+    "momentum": 0.871,
+    "price": 276.22
    },
    {
     "ticker": "SN",
     "name": "SharkNinja",
     "sector": "Consumer Discretionary",
-    "momentum": 0.7353,
-    "price": 254.95
-   },
-   {
-    "ticker": "GPN",
-    "name": "Global Payments",
-    "sector": "Financials",
-    "momentum": 0.5366,
-    "price": 93.29
-   },
-   {
-    "ticker": "ACN",
-    "name": "Accenture",
-    "sector": "Information Technology",
-    "momentum": 0.5319,
-    "price": 251.95
+    "momentum": 0.79,
+    "price": 248.93
    },
    {
     "ticker": "RVTY",
     "name": "Revvity",
     "sector": "Health Care",
-    "momentum": 0.4912,
-    "price": 155.06
+    "momentum": 0.5884,
+    "price": 151.54
+   },
+   {
+    "ticker": "GPN",
+    "name": "Global Payments",
+    "sector": "Financials",
+    "momentum": 0.5755,
+    "price": 92.43
    },
    {
     "ticker": "MTD",
     "name": "Mettler Toledo",
     "sector": "Health Care",
-    "momentum": 0.481,
-    "price": 1718.87
+    "momentum": 0.5554,
+    "price": 1712.7
    },
    {
-    "ticker": "REGN",
-    "name": "Regeneron Pharmaceuticals",
-    "sector": "Health Care",
-    "momentum": 0.4694,
-    "price": 1060.48
+    "ticker": "P",
+    "name": "Everpure",
+    "sector": "Information Technology",
+    "momentum": 0.5458,
+    "price": 113.28
    },
    {
-    "ticker": "IQV",
-    "name": "IQVIA",
-    "sector": "Health Care",
-    "momentum": 0.4595,
-    "price": 266.06
-   },
-   {
-    "ticker": "MPC",
-    "name": "Marathon Petroleum",
-    "sector": "Energy",
-    "momentum": 0.4478,
-    "price": 362.08
-   },
-   {
-    "ticker": "ABNB",
-    "name": "Airbnb",
-    "sector": "Consumer Discretionary",
-    "momentum": 0.4464,
-    "price": 185.76
+    "ticker": "OKTA",
+    "name": "Okta, Inc.",
+    "sector": "Information Technology",
+    "momentum": 0.5452,
+    "price": 208.56
    },
    {
     "ticker": "SWK",
     "name": "Stanley Black & Decker",
     "sector": "Industrials",
-    "momentum": 0.446,
-    "price": 107.15
+    "momentum": 0.5377,
+    "price": 106.98
    },
    {
-    "ticker": "PYPL",
-    "name": "PayPal",
-    "sector": "Financials",
-    "momentum": 0.4324,
-    "price": 57.11
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals",
+    "sector": "Health Care",
+    "momentum": 0.5308,
+    "price": 1052.01
    },
    {
-    "ticker": "ROP",
-    "name": "Roper Technologies",
+    "ticker": "IQV",
+    "name": "IQVIA",
+    "sector": "Health Care",
+    "momentum": 0.5307,
+    "price": 260.69
+   },
+   {
+    "ticker": "ACN",
+    "name": "Accenture",
     "sector": "Information Technology",
-    "momentum": 0.4283,
-    "price": 486.53
+    "momentum": 0.522,
+    "price": 243.7
+   },
+   {
+    "ticker": "ZBRA",
+    "name": "Zebra Technologies",
+    "sector": "Information Technology",
+    "momentum": 0.507,
+    "price": 323.63
+   },
+   {
+    "ticker": "TMO",
+    "name": "Thermo Fisher Scientific",
+    "sector": "Health Care",
+    "momentum": 0.4997,
+    "price": 696.4
    }
   ]
  },
@@ -270,5 +270,5 @@
   "Vistra Corp. (VST)",
   "Western Digital (WDC)"
  ],
- "universe": 456
+ "universe": 455
 }
