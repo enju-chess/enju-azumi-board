@@ -1,9 +1,9 @@
 {
  "market": "us",
- "updated": "2026-12-11 20:47",
- "price_date": "2026-12-10",
+ "updated": "2026-12-12 20:58",
+ "price_date": "2026-12-11",
  "rule": "S&P500（AI関連を除く）の6ヶ月モメンタム上位10銘柄を均等な金額で持つ。毎月末に入れ替え。",
- "usdjpy": 161.22,
+ "usdjpy": 161.56,
  "dip_rule": false,
  "official": {
   "date": "2026-11-30",
@@ -13,215 +13,215 @@
     "name": "Charles River Laboratories",
     "sector": "Health Care",
     "momentum": 1.0657,
-    "price": 327.65
+    "price": 326.71
    },
    {
     "ticker": "ILMN",
     "name": "Illumina, Inc.",
     "sector": "Health Care",
     "momentum": 0.7644,
-    "price": 201.6
+    "price": 198.65
    },
    {
     "ticker": "MRNA",
     "name": "Moderna",
     "sector": "Health Care",
     "momentum": 0.7461,
-    "price": 238.7
+    "price": 235.11
    },
    {
     "ticker": "SN",
     "name": "SharkNinja",
     "sector": "Consumer Discretionary",
     "momentum": 0.7049,
-    "price": 246.83
+    "price": 241.23
    },
    {
     "ticker": "MPC",
     "name": "Marathon Petroleum",
     "sector": "Energy",
     "momentum": 0.6767,
-    "price": 358.23
+    "price": 347.71
    },
    {
     "ticker": "RVTY",
     "name": "Revvity",
     "sector": "Health Care",
     "momentum": 0.651,
-    "price": 147.52
+    "price": 147.57
    },
    {
     "ticker": "VEEV",
     "name": "Veeva Systems",
     "sector": "Health Care",
     "momentum": 0.645,
-    "price": 270.39
+    "price": 264.62
    },
    {
     "ticker": "P",
     "name": "Everpure",
     "sector": "Information Technology",
     "momentum": 0.6246,
-    "price": 109.08
+    "price": 105.23
    },
    {
     "ticker": "OKTA",
     "name": "Okta, Inc.",
     "sector": "Information Technology",
     "momentum": 0.5871,
-    "price": 196.28
+    "price": 195.5
    },
    {
     "ticker": "VLO",
     "name": "Valero Energy",
     "sector": "Energy",
     "momentum": 0.5288,
-    "price": 345.05
+    "price": 332.46
    },
    {
     "ticker": "PSX",
     "name": "Phillips 66",
     "sector": "Energy",
     "momentum": 0.5261,
-    "price": 246.03
+    "price": 236.42
    },
    {
     "ticker": "ZBRA",
     "name": "Zebra Technologies",
     "sector": "Information Technology",
     "momentum": 0.5098,
-    "price": 305.84
+    "price": 307.62
    },
    {
     "ticker": "IQV",
     "name": "IQVIA",
     "sector": "Health Care",
     "momentum": 0.4723,
-    "price": 254.99
+    "price": 255.74
    },
    {
     "ticker": "MTD",
     "name": "Mettler Toledo",
     "sector": "Health Care",
     "momentum": 0.4521,
-    "price": 1665.34
+    "price": 1669.49
    },
    {
     "ticker": "ALLE",
     "name": "Allegion",
     "sector": "Industrials",
     "momentum": 0.4478,
-    "price": 182.92
+    "price": 186.15
    }
   ]
  },
  "latest": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "top": [
    {
     "ticker": "VEEV",
     "name": "Veeva Systems",
     "sector": "Health Care",
-    "momentum": 0.8914,
-    "price": 270.39
+    "momentum": 0.9103,
+    "price": 264.62
    },
    {
     "ticker": "CRL",
     "name": "Charles River Laboratories",
     "sector": "Health Care",
-    "momentum": 0.8388,
-    "price": 327.65
+    "momentum": 0.8276,
+    "price": 326.71
    },
    {
     "ticker": "MRNA",
     "name": "Moderna",
     "sector": "Health Care",
-    "momentum": 0.8244,
-    "price": 238.7
-   },
-   {
-    "ticker": "SN",
-    "name": "SharkNinja",
-    "sector": "Consumer Discretionary",
-    "momentum": 0.6705,
-    "price": 246.83
+    "momentum": 0.799,
+    "price": 235.11
    },
    {
     "ticker": "PTC",
     "name": "PTC Inc.",
     "sector": "Information Technology",
-    "momentum": 0.6602,
-    "price": 196.18
+    "momentum": 0.7254,
+    "price": 196.2
    },
    {
-    "ticker": "ACN",
-    "name": "Accenture",
-    "sector": "Information Technology",
-    "momentum": 0.5742,
-    "price": 240.05
+    "ticker": "SN",
+    "name": "SharkNinja",
+    "sector": "Consumer Discretionary",
+    "momentum": 0.696,
+    "price": 241.23
    },
    {
     "ticker": "RVTY",
     "name": "Revvity",
     "sector": "Health Care",
-    "momentum": 0.5689,
-    "price": 147.52
-   },
-   {
-    "ticker": "GPN",
-    "name": "Global Payments",
-    "sector": "Financials",
-    "momentum": 0.5628,
-    "price": 86.48
-   },
-   {
-    "ticker": "MTD",
-    "name": "Mettler Toledo",
-    "sector": "Health Care",
-    "momentum": 0.5346,
-    "price": 1665.34
-   },
-   {
-    "ticker": "IQV",
-    "name": "IQVIA",
-    "sector": "Health Care",
-    "momentum": 0.5197,
-    "price": 254.99
-   },
-   {
-    "ticker": "OKTA",
-    "name": "Okta, Inc.",
-    "sector": "Information Technology",
-    "momentum": 0.518,
-    "price": 196.28
-   },
-   {
-    "ticker": "TMO",
-    "name": "Thermo Fisher Scientific",
-    "sector": "Health Care",
-    "momentum": 0.5126,
-    "price": 673.88
-   },
-   {
-    "ticker": "GDDY",
-    "name": "GoDaddy",
-    "sector": "Information Technology",
-    "momentum": 0.505,
-    "price": 99.5
+    "momentum": 0.5896,
+    "price": 147.57
    },
    {
     "ticker": "REGN",
     "name": "Regeneron Pharmaceuticals",
     "sector": "Health Care",
-    "momentum": 0.4999,
-    "price": 1035.6
+    "momentum": 0.5691,
+    "price": 1041.1
+   },
+   {
+    "ticker": "OKTA",
+    "name": "Okta, Inc.",
+    "sector": "Information Technology",
+    "momentum": 0.5672,
+    "price": 195.5
+   },
+   {
+    "ticker": "MTD",
+    "name": "Mettler Toledo",
+    "sector": "Health Care",
+    "momentum": 0.5458,
+    "price": 1669.49
    },
    {
     "ticker": "MPC",
     "name": "Marathon Petroleum",
     "sector": "Energy",
-    "momentum": 0.4977,
-    "price": 358.23
+    "momentum": 0.5325,
+    "price": 347.71
+   },
+   {
+    "ticker": "TMO",
+    "name": "Thermo Fisher Scientific",
+    "sector": "Health Care",
+    "momentum": 0.5319,
+    "price": 671.34
+   },
+   {
+    "ticker": "ACN",
+    "name": "Accenture",
+    "sector": "Information Technology",
+    "momentum": 0.5197,
+    "price": 238.93
+   },
+   {
+    "ticker": "IQV",
+    "name": "IQVIA",
+    "sector": "Health Care",
+    "momentum": 0.5129,
+    "price": 255.74
+   },
+   {
+    "ticker": "HAS",
+    "name": "Hasbro",
+    "sector": "Consumer Discretionary",
+    "momentum": 0.4893,
+    "price": 118.85
+   },
+   {
+    "ticker": "GDDY",
+    "name": "GoDaddy",
+    "sector": "Information Technology",
+    "momentum": 0.4892,
+    "price": 102.85
    }
   ]
  },
