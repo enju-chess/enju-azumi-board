@@ -1,7 +1,7 @@
 {
  "market": "jp",
- "updated": "2026-12-17 23:36",
- "price_date": "2026-12-17",
+ "updated": "2026-12-18 23:21",
+ "price_date": "2026-12-18",
  "rule": "TOPIX500（AI関連を除く）の12ヶ月モメンタム上位10銘柄を均等な金額で持つ。新しく入った銘柄は、終値が5日線を下回った翌日に買う（押し目買い）。毎月末に入れ替え。",
  "usdjpy": 1.0,
  "dip_rule": true,
@@ -13,35 +13,35 @@
     "name": "セイコーグループ",
     "sector": "精密機器",
     "momentum": 2.1167,
-    "price": 8075.0,
-    "ma5": 8048.4,
-    "dip": false
+    "price": 8024.0,
+    "ma5": 8034.0,
+    "dip": true
    },
    {
     "ticker": "6098.T",
     "name": "リクルートホールディングス",
     "sector": "サービス業",
     "momentum": 1.2936,
-    "price": 17020.0,
-    "ma5": 16625.0,
-    "dip": false
+    "price": 16600.0,
+    "ma5": 16729.0,
+    "dip": true
    },
    {
     "ticker": "8368.T",
     "name": "百五銀行",
     "sector": "銀行業",
     "momentum": 1.2098,
-    "price": 1718.5,
-    "ma5": 1693.7,
-    "dip": false
+    "price": 1689.0,
+    "ma5": 1693.9,
+    "dip": true
    },
    {
     "ticker": "6752.T",
     "name": "パナソニック　ホールディングス",
     "sector": "電気機器",
     "momentum": 1.175,
-    "price": 2950.0,
-    "ma5": 2897.9,
+    "price": 2949.0,
+    "ma5": 2905.2,
     "dip": false
    },
    {
@@ -49,8 +49,8 @@
     "name": "ＦＵＪＩ",
     "sector": "機械",
     "momentum": 1.0663,
-    "price": 5437.0,
-    "ma5": 5137.0,
+    "price": 5452.0,
+    "ma5": 5246.2,
     "dip": false
    },
    {
@@ -58,8 +58,8 @@
     "name": "滋賀銀行",
     "sector": "銀行業",
     "momentum": 1.0181,
-    "price": 1801.0,
-    "ma5": 1773.6,
+    "price": 1804.0,
+    "ma5": 1777.6,
     "dip": false
    },
    {
@@ -67,8 +67,8 @@
     "name": "十六フィナンシャルグループ",
     "sector": "銀行業",
     "momentum": 1.0128,
-    "price": 1952.5,
-    "ma5": 1930.4,
+    "price": 1935.0,
+    "ma5": 1932.2,
     "dip": false
    },
    {
@@ -76,8 +76,8 @@
     "name": "シチズン時計",
     "sector": "精密機器",
     "momentum": 0.9847,
-    "price": 1938.5,
-    "ma5": 1916.2,
+    "price": 1933.5,
+    "ma5": 1923.0,
     "dip": false
    },
    {
@@ -85,8 +85,8 @@
     "name": "ハーモニック・ドライブ・システムズ",
     "sector": "機械",
     "momentum": 0.9681,
-    "price": 5977.0,
-    "ma5": 5100.0,
+    "price": 5980.0,
+    "ma5": 5353.0,
     "dip": false
    },
    {
@@ -94,8 +94,8 @@
     "name": "東海カーボン",
     "sector": "ガラス・土石製品",
     "momentum": 0.9675,
-    "price": 1562.5,
-    "ma5": 1521.9,
+    "price": 1569.0,
+    "ma5": 1535.3,
     "dip": false
    },
    {
@@ -103,8 +103,8 @@
     "name": "カシオ計算機",
     "sector": "電気機器",
     "momentum": 0.9211,
-    "price": 2194.5,
-    "ma5": 2140.2,
+    "price": 2172.0,
+    "ma5": 2149.0,
     "dip": false
    },
    {
@@ -112,8 +112,8 @@
     "name": "日清紡ホールディングス",
     "sector": "電気機器",
     "momentum": 0.9056,
-    "price": 1936.5,
-    "ma5": 1881.5,
+    "price": 1936.0,
+    "ma5": 1908.3,
     "dip": false
    },
    {
@@ -121,17 +121,17 @@
     "name": "宝ホールディングス",
     "sector": "食料品",
     "momentum": 0.8717,
-    "price": 2737.5,
-    "ma5": 2685.1,
-    "dip": false
+    "price": 2690.5,
+    "ma5": 2706.1,
+    "dip": true
    },
    {
     "ticker": "6724.T",
     "name": "セイコーエプソン",
     "sector": "電気機器",
     "momentum": 0.8429,
-    "price": 2901.5,
-    "ma5": 2828.6,
+    "price": 2911.5,
+    "ma5": 2851.0,
     "dip": false
    },
    {
@@ -139,149 +139,149 @@
     "name": "ほくほくフィナンシャルグループ",
     "sector": "銀行業",
     "momentum": 0.8124,
-    "price": 656.8,
-    "ma5": 653.04,
+    "price": 661.3,
+    "ma5": 652.9,
     "dip": false
    }
   ]
  },
  "latest": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "top": [
    {
     "ticker": "8050.T",
     "name": "セイコーグループ",
     "sector": "精密機器",
-    "momentum": 1.2792,
-    "price": 8075.0,
-    "ma5": 8048.4,
-    "dip": false
+    "momentum": 1.3422,
+    "price": 8024.0,
+    "ma5": 8034.0,
+    "dip": true
    },
    {
     "ticker": "6098.T",
     "name": "リクルートホールディングス",
     "sector": "サービス業",
-    "momentum": 1.2241,
-    "price": 17020.0,
-    "ma5": 16625.0,
-    "dip": false
+    "momentum": 1.0937,
+    "price": 16600.0,
+    "ma5": 16729.0,
+    "dip": true
    },
    {
-    "ticker": "4911.T",
-    "name": "資生堂",
-    "sector": "化学",
-    "momentum": 1.0452,
-    "price": 3983.0,
-    "ma5": 4131.2,
+    "ticker": "7867.T",
+    "name": "タカラトミー",
+    "sector": "その他製品",
+    "momentum": 0.9661,
+    "price": 5277.0,
+    "ma5": 5420.0,
     "dip": true
    },
    {
     "ticker": "6532.T",
     "name": "ベイカレント",
     "sector": "サービス業",
-    "momentum": 1.0185,
-    "price": 14400.0,
-    "ma5": 14323.0,
+    "momentum": 0.9231,
+    "price": 14850.0,
+    "ma5": 14436.0,
     "dip": false
    },
    {
-    "ticker": "7867.T",
-    "name": "タカラトミー",
-    "sector": "その他製品",
-    "momentum": 0.9881,
-    "price": 5345.0,
-    "ma5": 5454.4,
+    "ticker": "4911.T",
+    "name": "資生堂",
+    "sector": "化学",
+    "momentum": 0.9126,
+    "price": 4007.0,
+    "ma5": 4088.0,
     "dip": true
    },
    {
     "ticker": "8368.T",
     "name": "百五銀行",
     "sector": "銀行業",
-    "momentum": 0.9274,
-    "price": 1718.5,
-    "ma5": 1693.7,
-    "dip": false
+    "momentum": 0.8875,
+    "price": 1689.0,
+    "ma5": 1693.9,
+    "dip": true
    },
    {
     "ticker": "2531.T",
     "name": "宝ホールディングス",
     "sector": "食料品",
-    "momentum": 0.882,
-    "price": 2737.5,
-    "ma5": 2685.1,
-    "dip": false
+    "momentum": 0.8696,
+    "price": 2690.5,
+    "ma5": 2706.1,
+    "dip": true
    },
    {
     "ticker": "9147.T",
     "name": "ＮＩＰＰＯＮ　ＥＸＰＲＥＳＳホールディングス",
     "sector": "陸運業",
-    "momentum": 0.8531,
-    "price": 5707.0,
-    "ma5": 5709.6,
+    "momentum": 0.8622,
+    "price": 5641.0,
+    "ma5": 5701.2,
+    "dip": true
+   },
+   {
+    "ticker": "9831.T",
+    "name": "ヤマダホールディングス",
+    "sector": "小売業",
+    "momentum": 0.742,
+    "price": 829.0,
+    "ma5": 834.92,
     "dip": true
    },
    {
     "ticker": "7380.T",
     "name": "十六フィナンシャルグループ",
     "sector": "銀行業",
-    "momentum": 0.795,
-    "price": 1952.5,
-    "ma5": 1930.4,
+    "momentum": 0.7342,
+    "price": 1935.0,
+    "ma5": 1932.2,
     "dip": false
    },
    {
-    "ticker": "9831.T",
-    "name": "ヤマダホールディングス",
-    "sector": "小売業",
-    "momentum": 0.752,
-    "price": 833.8,
-    "ma5": 836.4,
-    "dip": true
-   },
-   {
-    "ticker": "3994.T",
-    "name": "マネーフォワード",
-    "sector": "情報・通信業",
-    "momentum": 0.7439,
-    "price": 5895.0,
-    "ma5": 5845.4,
+    "ticker": "2810.T",
+    "name": "ハウス食品グループ本社",
+    "sector": "食料品",
+    "momentum": 0.7162,
+    "price": 4661.0,
+    "ma5": 4639.6,
     "dip": false
-   },
-   {
-    "ticker": "7453.T",
-    "name": "良品計画",
-    "sector": "小売業",
-    "momentum": 0.7035,
-    "price": 4655.0,
-    "ma5": 4751.6,
-    "dip": true
    },
    {
     "ticker": "2222.T",
     "name": "寿スピリッツ",
     "sector": "食料品",
-    "momentum": 0.7016,
-    "price": 2833.0,
-    "ma5": 2833.1,
+    "momentum": 0.6574,
+    "price": 2759.5,
+    "ma5": 2824.7,
     "dip": true
    },
    {
-    "ticker": "8377.T",
-    "name": "ほくほくフィナンシャルグループ",
-    "sector": "銀行業",
-    "momentum": 0.6832,
-    "price": 656.8,
-    "ma5": 653.04,
+    "ticker": "7832.T",
+    "name": "バンダイナムコホールディングス",
+    "sector": "その他製品",
+    "momentum": 0.6497,
+    "price": 7162.0,
+    "ma5": 7099.6,
     "dip": false
+   },
+   {
+    "ticker": "2371.T",
+    "name": "カカクコム",
+    "sector": "サービス業",
+    "momentum": 0.6491,
+    "price": 3770.0,
+    "ma5": 3771.2,
+    "dip": true
    },
    {
     "ticker": "3563.T",
     "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
     "sector": "小売業",
-    "momentum": 0.6759,
-    "price": 4845.0,
-    "ma5": 4910.4,
-    "dip": true
+    "momentum": 0.6487,
+    "price": 4935.0,
+    "ma5": 4886.4,
+    "dip": false
    }
   ]
  },
@@ -318,5 +318,5 @@
   "ＳＵＭＣＯ (3436.T)",
   "ＳＷＣＣ (5805.T)"
  ],
- "universe": 464
+ "universe": 465
 }
