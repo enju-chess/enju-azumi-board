@@ -1,9 +1,9 @@
 {
  "market": "us",
- "updated": "2026-12-26 11:38",
- "price_date": "2026-12-24",
+ "updated": "2026-12-29 13:25",
+ "price_date": "2026-12-28",
  "rule": "S&P500（AI関連を除く）の6ヶ月モメンタム上位10銘柄を均等な金額で持つ。毎月末に入れ替え。",
- "usdjpy": 161.81,
+ "usdjpy": 162.67,
  "dip_rule": false,
  "official": {
   "date": "2026-11-30",
@@ -13,215 +13,215 @@
     "name": "Charles River Laboratories",
     "sector": "Health Care",
     "momentum": 1.0657,
-    "price": 360.28
+    "price": 361.4
    },
    {
     "ticker": "ILMN",
     "name": "Illumina, Inc.",
     "sector": "Health Care",
     "momentum": 0.7644,
-    "price": 232.75
+    "price": 234.18
    },
    {
     "ticker": "MRNA",
     "name": "Moderna",
     "sector": "Health Care",
     "momentum": 0.7461,
-    "price": 250.86
+    "price": 234.82
    },
    {
     "ticker": "SN",
     "name": "SharkNinja",
     "sector": "Consumer Discretionary",
     "momentum": 0.7049,
-    "price": 245.93
+    "price": 248.53
    },
    {
     "ticker": "MPC",
     "name": "Marathon Petroleum",
     "sector": "Energy",
     "momentum": 0.6767,
-    "price": 366.14
+    "price": 365.38
    },
    {
     "ticker": "RVTY",
     "name": "Revvity",
     "sector": "Health Care",
     "momentum": 0.651,
-    "price": 158.55
+    "price": 158.08
    },
    {
     "ticker": "VEEV",
     "name": "Veeva Systems",
     "sector": "Health Care",
     "momentum": 0.645,
-    "price": 274.38
+    "price": 277.66
    },
    {
     "ticker": "P",
     "name": "Everpure",
     "sector": "Information Technology",
     "momentum": 0.6246,
-    "price": 140.69
+    "price": 137.76
    },
    {
     "ticker": "OKTA",
     "name": "Okta, Inc.",
     "sector": "Information Technology",
     "momentum": 0.5871,
-    "price": 230.47
+    "price": 230.97
    },
    {
     "ticker": "VLO",
     "name": "Valero Energy",
     "sector": "Energy",
     "momentum": 0.5288,
-    "price": 365.52
+    "price": 366.07
    },
    {
     "ticker": "PSX",
     "name": "Phillips 66",
     "sector": "Energy",
     "momentum": 0.5261,
-    "price": 252.81
+    "price": 253.96
    },
    {
     "ticker": "ZBRA",
     "name": "Zebra Technologies",
     "sector": "Information Technology",
     "momentum": 0.5098,
-    "price": 325.92
+    "price": 334.51
    },
    {
     "ticker": "IQV",
     "name": "IQVIA",
     "sector": "Health Care",
     "momentum": 0.4723,
-    "price": 276.67
+    "price": 275.4
    },
    {
     "ticker": "MTD",
     "name": "Mettler Toledo",
     "sector": "Health Care",
     "momentum": 0.4521,
-    "price": 1692.52
+    "price": 1686.86
    },
    {
     "ticker": "ALLE",
     "name": "Allegion",
     "sector": "Industrials",
     "momentum": 0.4478,
-    "price": 182.76
+    "price": 182.16
    }
   ]
  },
  "latest": {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "top": [
    {
     "ticker": "ACN",
     "name": "Accenture",
     "sector": "Information Technology",
-    "momentum": 0.8375,
-    "price": 225.76
+    "momentum": 0.9668,
+    "price": 227.42
    },
    {
     "ticker": "PTC",
     "name": "PTC Inc.",
     "sector": "Information Technology",
-    "momentum": 0.6937,
-    "price": 196.94
-   },
-   {
-    "ticker": "VEEV",
-    "name": "Veeva Systems",
-    "sector": "Health Care",
-    "momentum": 0.5968,
-    "price": 274.38
-   },
-   {
-    "ticker": "OKTA",
-    "name": "Okta, Inc.",
-    "sector": "Information Technology",
-    "momentum": 0.5941,
-    "price": 230.47
-   },
-   {
-    "ticker": "SN",
-    "name": "SharkNinja",
-    "sector": "Consumer Discretionary",
-    "momentum": 0.5777,
-    "price": 245.93
-   },
-   {
-    "ticker": "REGN",
-    "name": "Regeneron Pharmaceuticals",
-    "sector": "Health Care",
-    "momentum": 0.563,
-    "price": 1049.51
-   },
-   {
-    "ticker": "CRL",
-    "name": "Charles River Laboratories",
-    "sector": "Health Care",
-    "momentum": 0.558,
-    "price": 360.28
+    "momentum": 0.721,
+    "price": 196.95
    },
    {
     "ticker": "CTSH",
     "name": "Cognizant",
     "sector": "Information Technology",
-    "momentum": 0.5403,
-    "price": 60.64
+    "momentum": 0.6526,
+    "price": 61.06
+   },
+   {
+    "ticker": "SN",
+    "name": "SharkNinja",
+    "sector": "Consumer Discretionary",
+    "momentum": 0.5883,
+    "price": 248.53
+   },
+   {
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals",
+    "sector": "Health Care",
+    "momentum": 0.5575,
+    "price": 1040.0
+   },
+   {
+    "ticker": "VEEV",
+    "name": "Veeva Systems",
+    "sector": "Health Care",
+    "momentum": 0.543,
+    "price": 277.66
+   },
+   {
+    "ticker": "OKTA",
+    "name": "Okta, Inc.",
+    "sector": "Information Technology",
+    "momentum": 0.5366,
+    "price": 230.97
    },
    {
     "ticker": "CBOE",
     "name": "Cboe Global Markets",
     "sector": "Financials",
-    "momentum": 0.5009,
-    "price": 373.37
+    "momentum": 0.5238,
+    "price": 375.5
+   },
+   {
+    "ticker": "CRL",
+    "name": "Charles River Laboratories",
+    "sector": "Health Care",
+    "momentum": 0.4722,
+    "price": 361.4
    },
    {
     "ticker": "WDAY",
     "name": "Workday, Inc.",
     "sector": "Information Technology",
-    "momentum": 0.443,
-    "price": 167.04
-   },
-   {
-    "ticker": "PLTR",
-    "name": "Palantir Technologies",
-    "sector": "Information Technology",
-    "momentum": 0.4273,
-    "price": 208.16
-   },
-   {
-    "ticker": "BDX",
-    "name": "Becton Dickinson",
-    "sector": "Health Care",
-    "momentum": 0.4193,
-    "price": 212.41
+    "momentum": 0.4601,
+    "price": 166.35
    },
    {
     "ticker": "ICE",
     "name": "Intercontinental Exchange",
     "sector": "Financials",
-    "momentum": 0.4167,
-    "price": 181.88
+    "momentum": 0.4515,
+    "price": 182.04
    },
    {
     "ticker": "ROP",
     "name": "Roper Technologies",
     "sector": "Information Technology",
-    "momentum": 0.4155,
-    "price": 452.13
+    "momentum": 0.4502,
+    "price": 454.75
+   },
+   {
+    "ticker": "TYL",
+    "name": "Tyler Technologies",
+    "sector": "Information Technology",
+    "momentum": 0.4455,
+    "price": 412.16
    },
    {
     "ticker": "MCK",
     "name": "McKesson",
     "sector": "Health Care",
-    "momentum": 0.4135,
-    "price": 1092.86
+    "momentum": 0.4427,
+    "price": 1098.5
+   },
+   {
+    "ticker": "BDX",
+    "name": "Becton Dickinson",
+    "sector": "Health Care",
+    "momentum": 0.434,
+    "price": 213.05
    }
   ]
  },
@@ -270,5 +270,5 @@
   "Vistra Corp. (VST)",
   "Western Digital (WDC)"
  ],
- "universe": 456
+ "universe": 455
 }
