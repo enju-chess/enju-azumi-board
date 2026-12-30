@@ -1,9 +1,9 @@
 {
  "market": "us",
- "updated": "2026-12-29 13:25",
- "price_date": "2026-12-28",
+ "updated": "2026-12-30 12:00",
+ "price_date": "2026-12-29",
  "rule": "S&P500（AI関連を除く）の6ヶ月モメンタム上位10銘柄を均等な金額で持つ。毎月末に入れ替え。",
- "usdjpy": 162.67,
+ "usdjpy": 162.76,
  "dip_rule": false,
  "official": {
   "date": "2026-11-30",
@@ -13,35 +13,35 @@
     "name": "Charles River Laboratories",
     "sector": "Health Care",
     "momentum": 1.0657,
-    "price": 361.4
+    "price": 361.58
    },
    {
     "ticker": "ILMN",
     "name": "Illumina, Inc.",
     "sector": "Health Care",
     "momentum": 0.7644,
-    "price": 234.18
+    "price": 234.54
    },
    {
     "ticker": "MRNA",
     "name": "Moderna",
     "sector": "Health Care",
     "momentum": 0.7461,
-    "price": 234.82
+    "price": 251.0
    },
    {
     "ticker": "SN",
     "name": "SharkNinja",
     "sector": "Consumer Discretionary",
     "momentum": 0.7049,
-    "price": 248.53
+    "price": 247.06
    },
    {
     "ticker": "MPC",
     "name": "Marathon Petroleum",
     "sector": "Energy",
     "momentum": 0.6767,
-    "price": 365.38
+    "price": 376.57
    },
    {
     "ticker": "RVTY",
@@ -55,173 +55,173 @@
     "name": "Veeva Systems",
     "sector": "Health Care",
     "momentum": 0.645,
-    "price": 277.66
+    "price": 277.2
    },
    {
     "ticker": "P",
     "name": "Everpure",
     "sector": "Information Technology",
     "momentum": 0.6246,
-    "price": 137.76
+    "price": 135.64
    },
    {
     "ticker": "OKTA",
     "name": "Okta, Inc.",
     "sector": "Information Technology",
     "momentum": 0.5871,
-    "price": 230.97
+    "price": 242.5
    },
    {
     "ticker": "VLO",
     "name": "Valero Energy",
     "sector": "Energy",
     "momentum": 0.5288,
-    "price": 366.07
+    "price": 377.71
    },
    {
     "ticker": "PSX",
     "name": "Phillips 66",
     "sector": "Energy",
     "momentum": 0.5261,
-    "price": 253.96
+    "price": 261.85
    },
    {
     "ticker": "ZBRA",
     "name": "Zebra Technologies",
     "sector": "Information Technology",
     "momentum": 0.5098,
-    "price": 334.51
+    "price": 332.21
    },
    {
     "ticker": "IQV",
     "name": "IQVIA",
     "sector": "Health Care",
     "momentum": 0.4723,
-    "price": 275.4
+    "price": 276.31
    },
    {
     "ticker": "MTD",
     "name": "Mettler Toledo",
     "sector": "Health Care",
     "momentum": 0.4521,
-    "price": 1686.86
+    "price": 1687.43
    },
    {
     "ticker": "ALLE",
     "name": "Allegion",
     "sector": "Industrials",
     "momentum": 0.4478,
-    "price": 182.16
+    "price": 183.6
    }
   ]
  },
  "latest": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "top": [
    {
     "ticker": "ACN",
     "name": "Accenture",
     "sector": "Information Technology",
-    "momentum": 0.9668,
-    "price": 227.42
+    "momentum": 0.9826,
+    "price": 230.71
    },
    {
     "ticker": "PTC",
     "name": "PTC Inc.",
     "sector": "Information Technology",
-    "momentum": 0.721,
-    "price": 196.95
+    "momentum": 0.7327,
+    "price": 197.19
    },
    {
     "ticker": "CTSH",
     "name": "Cognizant",
     "sector": "Information Technology",
-    "momentum": 0.6526,
-    "price": 61.06
-   },
-   {
-    "ticker": "SN",
-    "name": "SharkNinja",
-    "sector": "Consumer Discretionary",
-    "momentum": 0.5883,
-    "price": 248.53
+    "momentum": 0.6557,
+    "price": 61.41
    },
    {
     "ticker": "REGN",
     "name": "Regeneron Pharmaceuticals",
     "sector": "Health Care",
-    "momentum": 0.5575,
-    "price": 1040.0
+    "momentum": 0.5946,
+    "price": 1048.05
+   },
+   {
+    "ticker": "SN",
+    "name": "SharkNinja",
+    "sector": "Consumer Discretionary",
+    "momentum": 0.5563,
+    "price": 247.06
    },
    {
     "ticker": "VEEV",
     "name": "Veeva Systems",
     "sector": "Health Care",
-    "momentum": 0.543,
-    "price": 277.66
+    "momentum": 0.5304,
+    "price": 277.2
    },
    {
     "ticker": "OKTA",
     "name": "Okta, Inc.",
     "sector": "Information Technology",
-    "momentum": 0.5366,
-    "price": 230.97
-   },
-   {
-    "ticker": "CBOE",
-    "name": "Cboe Global Markets",
-    "sector": "Financials",
-    "momentum": 0.5238,
-    "price": 375.5
+    "momentum": 0.5204,
+    "price": 242.5
    },
    {
     "ticker": "CRL",
     "name": "Charles River Laboratories",
     "sector": "Health Care",
-    "momentum": 0.4722,
-    "price": 361.4
+    "momentum": 0.4877,
+    "price": 361.58
    },
    {
     "ticker": "WDAY",
     "name": "Workday, Inc.",
     "sector": "Information Technology",
-    "momentum": 0.4601,
-    "price": 166.35
+    "momentum": 0.4861,
+    "price": 167.72
    },
    {
-    "ticker": "ICE",
-    "name": "Intercontinental Exchange",
-    "sector": "Financials",
-    "momentum": 0.4515,
-    "price": 182.04
-   },
-   {
-    "ticker": "ROP",
-    "name": "Roper Technologies",
+    "ticker": "HPQ",
+    "name": "HP Inc.",
     "sector": "Information Technology",
-    "momentum": 0.4502,
-    "price": 454.75
+    "momentum": 0.4796,
+    "price": 32.68
    },
    {
-    "ticker": "TYL",
-    "name": "Tyler Technologies",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies",
     "sector": "Information Technology",
-    "momentum": 0.4455,
-    "price": 412.16
-   },
-   {
-    "ticker": "MCK",
-    "name": "McKesson",
-    "sector": "Health Care",
-    "momentum": 0.4427,
-    "price": 1098.5
+    "momentum": 0.4757,
+    "price": 208.53
    },
    {
     "ticker": "BDX",
     "name": "Becton Dickinson",
     "sector": "Health Care",
-    "momentum": 0.434,
-    "price": 213.05
+    "momentum": 0.4581,
+    "price": 214.39
+   },
+   {
+    "ticker": "ICE",
+    "name": "Intercontinental Exchange",
+    "sector": "Financials",
+    "momentum": 0.4547,
+    "price": 182.3
+   },
+   {
+    "ticker": "CBOE",
+    "name": "Cboe Global Markets",
+    "sector": "Financials",
+    "momentum": 0.4509,
+    "price": 379.87
+   },
+   {
+    "ticker": "PSX",
+    "name": "Phillips 66",
+    "sector": "Energy",
+    "momentum": 0.4472,
+    "price": 261.85
    }
   ]
  },
@@ -270,5 +270,5 @@
   "Vistra Corp. (VST)",
   "Western Digital (WDC)"
  ],
- "universe": 455
+ "universe": 456
 }
